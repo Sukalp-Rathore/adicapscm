@@ -1,0 +1,20 @@
+{
+  "name": "adicap-scm",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:auth": "npm run dev -w @adicap/auth-service",
+    "dev:supply": "npm run dev -w @adicap/supply-service",
+    "dev:gate": "npm run dev -w @adicap/gate-service",
+    "dev:gateway": "npm run dev -w @adicap/api-gateway",
+    "dev:web": "npm run dev -w @adicap/web",
+    "start:auth": "npm run start -w @adicap/auth-service",
+    "start:supply": "npm run start -w @adicap/supply-service",
+    "start:gateway": "npm run start -w @adicap/api-gateway",
+    "start:web": "npm run start -w @adicap/web"
+  }
+}
